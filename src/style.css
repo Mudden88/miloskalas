@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Stardos Stencil', sans-serif;
+}
+body {
+    background-image: url('./public/background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label {
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 8rem;
+    color: #fcfafa;
+    margin-bottom: 400px;
+}
+
+input {
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    height: 50px;
+    color: #241a1a;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+button {
+    padding: 20px 40px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    background-color: #f50202;
+    color: #130101;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+button:hover {
+    background-color: #c00101;
+}
+
+.success-message {
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    text-align: center;
+    color: #f5f2f2;
+}
+.success-message h1 {
+    font-size: 6rem;
+    margin-bottom: 0;
+    line-height: 1.2;
+}
+
+.success-message p {
+    font-size: 5rem;
+    font-weight: bold;
+    margin-bottom: 400px;
+}
