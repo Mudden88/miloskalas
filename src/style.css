@@ -7,7 +7,7 @@
     font-family: 'Stardos Stencil', sans-serif;
 }
 body {
-    background-image: url('./public/background.jpg');
+    background-image: url('./public/background.png');
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -19,7 +19,7 @@ body {
 }
 
 .wrapper {
-    max-width: 600px;
+    max-width: 100dvw;
     margin: 0 auto;
     padding: 20px;
     border-radius: 10px;
@@ -37,7 +37,6 @@ label {
     font-weight: bold;
     font-size: 8rem;
     color: #fcfafa;
-    margin-bottom: 400px;
 }
 
 input {
@@ -68,22 +67,37 @@ button:hover {
 }
 
 .success-message {
-    width: 100%;
+    width: 100dvw;
     margin: 0 auto;
     padding: 40px;
-    background-color: rgba(255, 255, 255, 0.3);
     border-radius: 10px;
     text-align: center;
     color: #f5f2f2;
+    display: none;
 }
 .success-message h1 {
     font-size: 6rem;
-    margin-bottom: 0;
+    margin-bottom: 40px;
     line-height: 1.2;
 }
 
 .success-message p {
     font-size: 5rem;
     font-weight: bold;
-    margin-bottom: 400px;
+}
+
+.fail-message {
+    width: fit-content;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    color: #f5f2f2;
+    display: none;
+}
+
+.fail-message h1 {
+    font-size: 6rem;
+    margin-bottom: 40px;
+    line-height: 1.2;
 }
