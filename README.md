@@ -1,15 +1,23 @@
 # Milos Kalas
 
-A simple browser-based escape room puzzle. Enter the password to reveal the first key.
+A simple browser-based escape room puzzle.
 
 ## Run locally
 
-Open `src/index.html` in a browser. No build step is required.
+Open `src/index.html` in a browser.
 
 ## How it works
 
-- Enter the password on the start page.
-- A correct answer takes you to the success page; an incorrect answer shows an alert.
-- The page uses a background image and a font loaded from Google Fonts.
+- Enter the password to reveal the first key.
+- A correct answer shows the success screen and plays a sound.
+- An incorrect answer allows retrying.
 
-The password check is implemented in client-side JavaScript, so it is only suitable for a demo—not for protecting sensitive content.
+![Preview](/src/public/preview.png)
+
+## Customize
+
+Change the password in `src/app.js`. Replace files in `src/public/` to customize the background and success sound.
+
+## Warning
+
+- This app IS NOT created with the intent to be deployed.

@@ -4,15 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Escape Room #1</title>
+        <link rel="stylesheet" type="text/css"
+            href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+        <link rel="stylesheet" type="text/css"
+            href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
     <link rel="stylesheet" href="style.css">
-    <script src="app.js" defer></script>
 
 </head>
 <body>
     <div class="wrapper">
-        <form id="myForm" onsubmit="checkAnswer(event)">
+            <div class="loading-spinner">
+                <i class="ph ph-spinner spin"></i>
+            </div>
+        <form id="myForm">
             <label for="answer">Lösenord</label>
-            <input type="password" name="answer" id="answer" placeholder="Skriv in lösenord">
+            <input type="password" name="answer" id="answer" placeholder="Skriv in lösenord" required autocomplete="off">
             <button type="submit">ENTER</button>
         </form>
         <div class="success-message">
@@ -21,8 +27,10 @@
         </div>
         <div class="fail-message">   
             <h1>Fel Lösenord</h1>
-            <button onclick="getBack()">Försök igen</button>
+            <button id="retryButton" type="button">FÖRSÖK IGEN</button>
         </div>
+   
     </div>
+<script src="app.js"></script>
 </body>
 </html>
