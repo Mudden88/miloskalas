@@ -17,17 +17,19 @@
                 <i class="ph ph-spinner spin"></i>
             </div>
         <form id="myForm">
-            <label for="answer">Lösenord</label>
-            <input type="password" name="answer" id="answer" placeholder="Skriv in lösenord" required autocomplete="off">
+            <label for="answer">PASSWORD_</label>
+            <input type="password" name="answer" id="answer" placeholder="Enter password here..." required autocomplete="off">
             <button type="submit">ENTER</button>
         </form>
         <div class="success-message">
-            <h1>Grattis!</h1>
-            <p>Ni har första nyckeln!</p>
+            <h1>ACCESS_GRANTED</h1>
+            <p class="code">0 6 7</p>
+            <span class="success-init">Initializing Next Clue, Please Wait</span>
+            <span class="success-clue">LETADÄRDETÄRKALLT_</span>
         </div>
         <div class="fail-message">   
-            <h1>Fel Lösenord</h1>
-            <button id="retryButton" type="button">FÖRSÖK IGEN</button>
+            <h1>ACCESS_DENIED_</h1>
+            <button id="retryButton" type="button">TRY_AGAIN</button>
         </div>
    
     </div>
