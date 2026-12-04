@@ -7,7 +7,7 @@ const loadingSpinner = document.querySelector(".loading-spinner");
 const init = document.querySelector(".success-init")
 const clue = document.querySelector(".success-clue")
 
-const password = ["SERVER9", "test"];
+const password = ["THISWILLBECORRECT", "test"];
 
 const path = "./public/ElevenLabs_Positive_chime_for_accepted_user_input.mp3";
 const audio = new Audio(path);
